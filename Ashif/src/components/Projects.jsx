@@ -41,7 +41,6 @@ const projectData = [
     {
         title: 'ChatFlow',
         description: 'A real-time messaging application designed around seamless communication, intuitive chat navigation, responsive interfaces, and modern conversation layouts.',
-        videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764394626/1764393871242766_dqfnqn.mp4',
         imageUrl: project1Img,
         liveUrl: 'https://whatsapp-4-nyet.onrender.com/',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/WhatsApp-4.git',
@@ -50,7 +49,6 @@ const projectData = [
     {
         title: 'CodeArena',
         description: 'An interactive coding assessment platform designed for students, educators, and developers. Features a structured coding workspace and a streamlined programming experience.',
-        videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764395075/1764395026924189_ij9257.mov',
         imageUrl: project7Img,
         liveUrl: 'https://codearena-compiler.vercel.app',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/CodeArena-Community',
@@ -59,7 +57,6 @@ const projectData = [
     {
         title: 'GitHub User Explorer',
         description: 'A responsive GitHub profile exploration tool that simplifies developer discovery through intuitive search, organized profile information, and clean visual presentation.',
-        videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764395357/1764395325884939_lrg7f4.mp4',
         imageUrl: project5Img,
         liveUrl: 'https://ridhamguptaprogramming-ops.github.io/GitHub-User-Explorer/',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/GitHub-User-Explorer',
