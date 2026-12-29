@@ -30,7 +30,7 @@ const ICONS = {
 
 const SOCIALS = [
   { name: 'LinkedIn', url: 'https://www.linkedin.com/in/ridhamgupta805/', icon: ICONS.LinkedIn },
-  { name: 'GitHub', url: 'https://github.com/ridhamguptaprogramming-ops', icon: ICONS.GitHub },
+  { name: 'GitHub', url: 'https://github.com/ridhamgupta020-ai', icon: ICONS.GitHub },
   { name: 'X', url: 'https://x.com/Ridhamgupta805', icon: ICONS.Twitter },
   { name: 'Mail', url: 'ridhamgupta020@gmail.com', icon: ICONS.Mail },
 ];
