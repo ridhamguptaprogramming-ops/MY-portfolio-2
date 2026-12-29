@@ -23,94 +23,49 @@ import { Truck } from 'lucide-react';
 // --- Data for the projects ---
 const projectData = [
     {
-        title: 'ChatFlow',
-        description: 'A modern e-commerce platform built with Blade and Laravel.',
-        videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764394626/1764393871242766_dqfnqn.mp4',
-        imageUrl: project1Img, // optional fallback
-        liveUrl: 'https://whatsapp-4-nyet.onrender.com/',
-        repoUrl: 'https://github.com/ridhamguptaprogramming-ops/WhatsApp-4.git',
-        tags: ['Blade', 'Laravel', 'MySQL'],
+        title: 'Draftly 2.0',
+        description: 'A modern digital publishing platform designed for writers and creators. Features a distraction-free editor, creator dashboard, responsive layouts, dark mode, and intuitive content discovery.',
+        imageUrl: project2Img,
+        liveUrl: 'https://frontend-seven-gamma-44.vercel.app/',
+        repoUrl: 'https://github.com/ridhamgupta020-ai/Draftly-2.0',
+        tags: ['UI/UX Design', 'JavaScript', 'FastAPI', 'Supabase'],
     },
     {
-        title: 'CodeArena-Community',
-        description: 'Secure Online Coding Assessment Platform and Online Compiler for students, teachers, and developers.',
+        title: 'AURAYAN',
+        description: 'A luxury fragrance e-commerce experience featuring elegant typography, premium visual storytelling, interactive product showcases, and a streamlined shopping journey.',
+        imageUrl: project3Img,
+        liveUrl: 'https://aurayan-30.vercel.app/',
+        repoUrl: 'https://github.com/ridhamgupta020-ai/AURAYAN-3.0',
+        tags: ['UI/UX Design', 'React.js', 'E-Commerce', 'Supabase'],
+    },
+    {
+        title: 'ChatFlow',
+        description: 'A real-time messaging application designed around seamless communication, intuitive chat navigation, responsive interfaces, and modern conversation layouts.',
+        videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764394626/1764393871242766_dqfnqn.mp4',
+        imageUrl: project1Img,
+        liveUrl: 'https://whatsapp-4-nyet.onrender.com/',
+        repoUrl: 'https://github.com/ridhamguptaprogramming-ops/WhatsApp-4.git',
+        tags: ['UI/UX Design', 'React.js', 'JavaScript', 'Firebase'],
+    },
+    {
+        title: 'CodeArena',
+        description: 'An interactive coding assessment platform designed for students, educators, and developers. Features a structured coding workspace and a streamlined programming experience.',
         videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764395075/1764395026924189_ij9257.mov',
         imageUrl: project7Img,
         liveUrl: 'https://codearena-compiler.vercel.app',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/CodeArena-Community',
-        tags: ['TypeScript', 'Java', 'CSS', 'javaScript'],
+        tags: ['TypeScript', 'Java', 'JavaScript', 'Responsive Design'],
     },
     {
-        title: 'GitHub-User-Explorer',
-        description: 'A real-time trading application using Django and Bootstrap 5.',
+        title: 'GitHub User Explorer',
+        description: 'A responsive GitHub profile exploration tool that simplifies developer discovery through intuitive search, organized profile information, and clean visual presentation.',
         videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764395357/1764395325884939_lrg7f4.mp4',
         imageUrl: project5Img,
         liveUrl: 'https://ridhamguptaprogramming-ops.github.io/GitHub-User-Explorer/',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/GitHub-User-Explorer',
-        tags: ['JavaScript', 'CSS', 'HTML'],
+        tags: ['JavaScript', 'HTML5', 'CSS3', 'GitHub API'],
     },
-    // {
-    //     title: 'Creatorhub',
-    //     description: 'An Influencer Marketing platform for Creators and brands built with React.',
-    //     videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764396382/1764396334647746_qruqaf.mp4',
-
-    //     liveUrl: 'https://creatorhub.in',
-    //     repoUrl: '#',
-    //     tags: ['React', 'Node.js', 'MongoDB'],
-    // },
-    // {
-    //     title: 'Tea Country',
-    //     description: 'A Tourist website created with React.',
-    //     // --- 2. Use the imported variable here ---
-    //     imageUrl: project2Img,
-    //     liveUrl: 'https://teacountry.in',
-    //     repoUrl: '#',
-    //     tags: ['React', 'Vue', 'Tailwind CSS'],
-    // },
-    // // {
-    // //     title: 'MeghaRise Products',
-    // //     description: 'A modern e-commerce platform using React (Its Frontend Only For Now).',
-    // //     // --- 2. Use the imported variable here ---
-    // //     imageUrl: project3Img,
-    // //     liveUrl: 'https://meghariseproducts.com',
-    // //     repoUrl: '#',
-    // //     tags: ['React', 'Vue', 'Tailwind CSS'],
-    // // },
-    // {
-    //     title: 'Scabbard Tech',
-    //     description: 'A Digital Marketing website built with React, Vue and Tailwind CSS.',
-    //     videoUrl: 'https://res.cloudinary.com/dktapziq9/video/upload/v1764397211/1764397136159111_zlcckk.mp4',
-    //     liveUrl: 'https://scabbardtech.com',
-    //     repoUrl: '#',
-    //     tags: ['React', 'Vue', 'Tailwind CSS'],
-    // },
-
-    //     {
-    //     title: 'Jana Kalyan Swastha sewa',
-    //     description: 'A Healthcare website built with HTML and php.',
-    //     imageUrl: project6Img,
-    //     liveUrl: 'https://jkssewa.org',
-    //     repoUrl: '#',
-    //     tags: ['HTML', 'CSS', 'JavaScript','PHP', 'MySQL'],
-    // },
-    // {
-    //     title: 'Janaewa',
-    //     description: 'A NGO website built with HTML, CSS and JavaScript.',
-    //     imageUrl: project8Img,
-    //     liveUrl: 'https://janasewa.org',
-    //     repoUrl: '#',
-    //     tags: ['HTML', 'CSS', 'JavaScript'],
-    // },
-    //     {
-    //     title: 'Earmacs',
-    //     description: 'A Hotel Management website built with Wordpress and PHP.',
-    //     imageUrl: project9Img,
-    //     liveUrl: 'https://earmacs.com',
-    //     repoUrl: '#',
-    //     tags: ['Wordpress', 'PHP'],
-    // },
 ];
-
 // --- Single Project Card Component ---
 const ProjectCard = ({ project }) => (
     <GlareHover
