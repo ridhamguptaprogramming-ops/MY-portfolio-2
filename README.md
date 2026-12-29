@@ -1,9 +1,3 @@
-![App Screenshot](https://github.com/Deadcoder001/AshifPf/blob/main/screen.gif)
-
-# AshifPf - Personal Portfolio 
-
-![Repo Views](https://komarev.com/ghpvc/?username=Deadcoder001-AshifPf&label=Repo%20Views&style=flat-square&color=blue)
-
 This is a personal portfolio website built with React, Vite, and other modern web technologies.
 
 ## Live Demo
