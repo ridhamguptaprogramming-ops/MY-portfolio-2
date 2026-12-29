@@ -36,7 +36,7 @@ const projectData = [
         imageUrl: project3Img,
         liveUrl: 'https://aurayan-30.vercel.app/',
         repoUrl: 'https://github.com/ridhamgupta020-ai/AURAYAN-3.0',
-        tags: ['UI/UX Design', 'React.js', 'E-Commerce', 'Supabase'],
+        tags: ['UI/UX Design', 'React.js', 'Supabase'],
     },
     {
         title: 'ChatFlow',
@@ -52,7 +52,7 @@ const projectData = [
         imageUrl: project7Img,
         liveUrl: 'https://codearena-compiler.vercel.app',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/CodeArena-Community',
-        tags: ['TypeScript', 'Java', 'JavaScript', 'Responsive Design'],
+        tags: ['TypeScript', 'Java', 'JavaScript'],
     },
     {
         title: 'GitHub User Explorer',
