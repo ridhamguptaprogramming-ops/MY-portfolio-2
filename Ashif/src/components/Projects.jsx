@@ -24,7 +24,7 @@ import { Truck } from 'lucide-react';
 const projectData = [
     {
         title: 'Draftly 2.0',
-        description: 'A modern digital publishing platform designed for writers and creators. Features a distraction-free editor, creator dashboard, responsive layouts, dark mode, and intuitive content discovery.',
+        description: 'A modern publishing platform with a distraction-free editor, creator dashboard, dark mode, and intuitive content discovery',
         imageUrl: project2Img,
         liveUrl: 'https://frontend-seven-gamma-44.vercel.app/',
         repoUrl: 'https://github.com/ridhamgupta020-ai/Draftly-2.0',
@@ -32,7 +32,7 @@ const projectData = [
     },
     {
         title: 'AURAYAN',
-        description: 'A luxury fragrance e-commerce experience featuring elegant typography, premium visual storytelling, interactive product showcases, and a streamlined shopping journey.',
+        description: 'A luxury fragrance e-commerce platform with elegant design, interactive product showcases, and seamless shopping.',
         imageUrl: project3Img,
         liveUrl: 'https://aurayan-30.vercel.app/',
         repoUrl: 'https://github.com/ridhamgupta020-ai/AURAYAN-3.0',
@@ -40,7 +40,7 @@ const projectData = [
     },
     {
         title: 'ChatFlow',
-        description: 'A real-time messaging application designed around seamless communication, intuitive chat navigation, responsive interfaces, and modern conversation layouts.',
+        description: 'A real-time messaging app with intuitive navigation, responsive design, and seamless communication',
         imageUrl: project1Img,
         liveUrl: 'https://whatsapp-4-nyet.onrender.com/',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/WhatsApp-4.git',
@@ -48,7 +48,7 @@ const projectData = [
     },
     {
         title: 'CodeArena',
-        description: 'An interactive coding assessment platform designed for students, educators, and developers. Features a structured coding workspace and a streamlined programming experience.',
+        description: 'An interactive coding assessment platform with a structured workspace and seamless programming experience.',
         imageUrl: project7Img,
         liveUrl: 'https://codearena-compiler.vercel.app',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/CodeArena-Community',
@@ -56,7 +56,7 @@ const projectData = [
     },
     {
         title: 'GitHub User Explorer',
-        description: 'A responsive GitHub profile exploration tool that simplifies developer discovery through intuitive search, organized profile information, and clean visual presentation.',
+        description: 'A responsive GitHub profile explorer with intuitive search and organized developer insights',
         imageUrl: project5Img,
         liveUrl: 'https://ridhamguptaprogramming-ops.github.io/GitHub-User-Explorer/',
         repoUrl: 'https://github.com/ridhamguptaprogramming-ops/GitHub-User-Explorer',
